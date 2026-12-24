@@ -11,3 +11,12 @@ Overview: summary by city and by hour band, a margin-per-order chart by hour ban
 Drill-down: break down by week, hour band, city or group, optionally focused on one city, plus a city × hour band heatmap of margin per order.
 Experiment: night orders per assigned user by week (free vs control) with the weekly lift, plus the headline statistics with confidence intervals.
 Definitions: how every metric is calculated.
+
+Run it locally
+bash
+cd zippto_streamlit
+python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+streamlit run app.py
+
+The app opens at http://localhost:8501.
